@@ -13,6 +13,9 @@ export default {
       { protocol: 'https', hostname: 'img.notionusercontent.com' }
     ],
     formats: ['image/avif', 'image/webp'],
+    // allow hosts that resolve to private/fake IPs locally (e.g. proxy DNS),
+    // only the hostnames in `remotePatterns` above are fetched
+    dangerouslyAllowLocalIP: true,
     dangerouslyAllowSVG: true,
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;"
   }
